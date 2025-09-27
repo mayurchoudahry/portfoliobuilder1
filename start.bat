@@ -1,0 +1,9 @@
+@echo off
+echo Starting Portfolio Builder Platform...
+echo.
+echo Installing dependencies...
+npm install --force
+echo.
+echo Starting development server...
+npm run dev
+pause
